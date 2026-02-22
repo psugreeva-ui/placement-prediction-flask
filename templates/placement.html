@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Placement Prediction</title>
+</head>
+
+<body>
+
+<h2>Student Placement Prediction</h2>
+
+<form action="/predict">
+
+CGPA:
+
+<input type="number" step="0.1" name="cgpa" required>
+
+Aptitude:
+
+<input type="number" name="aptitude" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h3>{{ result }}</h3>
+
+</body>
+</html>
